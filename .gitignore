@@ -35,3 +35,5 @@ dist-ssr
 n8n-backup/creds.json
 # YouTube Scout: hardcoded YouTube Data API key in HTTP nodes
 n8n-backup/goesenKCWrYBDBSG.json
+# n8n full volume backup (contains encryption key + credentials)
+n8n-backup/*.tar.gz
